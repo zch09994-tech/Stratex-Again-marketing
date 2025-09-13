@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.card-hover {
+    transition: all 0.3s ease;
+}
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.portfolio-item {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.portfolio-item:hover {
+    transform: scale(1.05);
+}
+
+.page {
+    display: none;
+}
+.page.active {
+    display: block;
+}
+
+.nav-link.active {
+    color: #4f46e5;
+    font-weight: 600;
+}
